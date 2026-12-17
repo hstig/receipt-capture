@@ -35,7 +35,7 @@ Optional: MQTT connection
 
 ## Quick start
 
-To be added once milestone 0 is done.
+See [QUICKSTART.md](QUICKSTART.md).
 
 ## Roadmap
  - [X] Milestone 0: Set up the Zephyr toolchain, run a sample program on the board, test the display
