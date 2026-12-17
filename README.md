@@ -13,10 +13,7 @@ Three cameras are planned (overhead, left, right) that share one DCMI bus. The a
 | Part | Model | Notes |
 |---|---|---|
 | Main board | STM32F746G-DISCO (MB1191 B-02) | Cortex-M7, display, camera connector (DCMI), microSD, 16 MB SDRAM |
-| Camera (planned: 3) | OV2640 modules [enter exact module] | Connected in parallel via DCMI; individual camera selection via I²C and PWDN. Check pin assignment in board manual UM1907. |
-| Control board (optional) | STM32L476 | Lighting and mechanics, later |
-| Lighting | [optional] | |
-| Mechanics | [optional: mount, turntable] | |
+| Camera (planned: 3) | OV2640 modules | Connected in parallel via DCMI; individual camera selection via I²C and PWDN. Pin assignment in board manual UM1907 should be checked. |
 
 ## Target (concept)
 
@@ -34,7 +31,7 @@ Operating system: Zephyr RTOS (built with west), Zephyr board name: stm32f746g_d
 Camera capture: DCMI and the Zephyr video API [feasibility to be checked]
 Display: live preview on the board's display
 Storage: files with metadata (JSON) on microSD
-Optional: MQTT connection, control of the L476 via UART or I²C
+Optional: MQTT connection
 
 ## Quick start
 
@@ -48,8 +45,7 @@ To be added once milestone 0 is done.
  - [ ] Milestone 3a: Resolve the open hardware questions and measure them (tri-state data lines, SCCB in power-down)
  - [ ] Milestone 3b: Switch to a second camera via PWDN
  - [ ] Milestone 3c: Third camera, capture from three angles
- - [ ] Milestone 4: Lighting and mechanics via the STM32L476
- - [ ] Milestone 5: Optional: transfer via MQTT
+ - [ ] Milestone 4: Optional: transfer via MQTT
 
 ## Limitations
 - Running several cameras on one DCMI bus has not been tested yet. If it does not work, there are fallbacks (see docs/wiring.md).
