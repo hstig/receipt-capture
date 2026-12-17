@@ -18,10 +18,15 @@ Three cameras are planned (overhead, left, right) that share one DCMI bus. The a
 | Lighting | [optional] | |
 | Mechanics | [optional: mount, turntable] | |
 
+## Target (concept)
 
-Photo of the setup: docs/setup.jpg (to follow). The image is an AI-generated concept image, not a photo of the real setup.
-<img width="1672" height="941" alt="Dreifach-Kamera-Belegscanner mit STM32F7" src="https://github.com/user-attachments/assets/e610bdc2-e12c-4b97-a104-9ab06c97eb83" />
+AI-generated concept image, not a real photo.
+<img width="800" alt="Concept: triple-camera receipt scanner with STM32F7" src="https://github.com/user-attachments/assets/e610bdc2-e12c-4b97-a104-9ab06c97eb83" />
 
+## Current state: Milestone 0
+
+Real photo: display test running on the STM32F746G-DISCO.
+<img width="5664" height="2752" alt="20261217_142234 jpg png(1)" src="https://github.com/user-attachments/assets/3c8f45f7-5a87-4c03-8622-c7ca8213cf00" />
 
 ## Software
 Language: C
